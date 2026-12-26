@@ -44,12 +44,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.timeandjoy.com/project-detail?project=terrace-cafe</loc>
-    <lastmod>2026-10-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.timeandjoy.com/project-detail?project=gallery-clinic</loc>
     <lastmod>2026-10-26</lastmod>
     <changefreq>monthly</changefreq>
@@ -64,6 +58,24 @@
   <url>
     <loc>https://www.timeandjoy.com/project-detail?project=layered-house</loc>
     <lastmod>2026-10-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.timeandjoy.com/project-detail?project=french-country-residence</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.timeandjoy.com/project-detail?project=lushan-french-residence</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.timeandjoy.com/project-detail?project=luxelake-amber-isle</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
